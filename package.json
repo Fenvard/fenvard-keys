@@ -1,0 +1,25 @@
+{
+  "name": "fenvard-keys",
+  "version": "1.0.0",
+  "description": "The code from the Fenvard wallet extension that creates your keys, encrypts them and finds your accounts.",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "homepage": "https://fenvard.com",
+  "scripts": {
+    "test": "vitest run",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@noble/curves": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@scure/base": "2.4.0",
+    "@scure/bip32": "2.4.0",
+    "@scure/bip39": "2.4.0",
+    "@scure/btc-signer": "2.4.1"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}
